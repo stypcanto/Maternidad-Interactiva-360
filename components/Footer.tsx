@@ -158,7 +158,7 @@ export default function Footer() {
           </div>
 
           <div className="relative text-center">
-            <motion.p
+            <motion.div
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
@@ -203,7 +203,7 @@ export default function Footer() {
               >
                 para futuras mamás
               </motion.span>
-            </motion.p>
+            </motion.div>
             <motion.p
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
